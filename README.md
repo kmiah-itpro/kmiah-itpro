@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hello, my name is Kamal
+
+The aim of this site is to demo some of the work I have done and to help others.  I primarily specialise in Active Directory, PKI and slowly moving to Entra & Azure!
 
 <!--
 **kmiah-itpro/kmiah-itpro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
